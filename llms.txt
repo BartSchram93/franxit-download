@@ -1,10 +1,10 @@
 # Franxit
 
-> Franxit is a free Android app that tells you where a product is cheapest and whether now is a good moment to buy it. It looks at the price in several shops and at what the product cost over the past year, and gives advice such as "buy now" or "wait", or "no advice yet" when there is too little price history. It gives advice, not forecasts. No account, no ads. Android only (Android 8 or newer). Available in Dutch, French and English.
+> Franxit is a free Android app that tells you where a product is cheapest and whether now is a good moment to buy it. It looks at the price in several shops and at what the product cost over the past year, and says how good the price is, from "top price" to "high price", or "no data" when there is too little price history. It gives advice, not forecasts. No account, no ads. Android only (Android 8 or newer). Available in Dutch, French and English.
 
 ## Key facts
 - What it does: you pick a product (type its name, or share a shop page with the app); Franxit analyses the price per shop and the price history of the past year, and gives one of five pieces of advice.
-- The five advice labels: Buy now (the price is historically very attractive), Consider (good, but not exceptional), Wait (not particularly attractive; wait or set a price alert), Skip it (the price is high right now compared with its history), No advice yet (too little history to judge).
+- The five advice labels: Top price (the price is historically very attractive), Good price (good, but not exceptional), Normal price (around what it usually costs; set a price alert for a lower one), High price (the price is high right now compared with its history), No data (too little history to judge).
 - Price: free. No subscription, no account, no advertising.
 - Platform: Android only for now. There is no iPhone version yet. It is available on Google Play.
 - Privacy: tracked products stay on the phone. There is no account. The app contains no usage statistics.
